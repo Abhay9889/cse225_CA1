@@ -11,21 +11,6 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun SplashScreen() {
-    @Composable
-fun ListScreen() {
-
-    val places = listOf(
-        "Jaipur 🏰",
-        "Delhi 🇮🇳",
-        "Goa 🏖️",
-        "Manali ⛰️",
-        "Udaipur 🌊",
-        "Agra 🕌",
-        "Varanasi 🔥",
-        "Rishikesh 🧘",
-        "Kerala 🌴",
-        "Ladakh ❄️"
-    )
     Column(
         modifier = Modifier.fillMaxSize(),
         verticalArrangement = Arrangement.Center,
@@ -41,16 +26,4 @@ fun ListScreen() {
 
         Text(text = "Travel Guide 🇮🇳", fontSize = 22.sp)
     }
-    Column(modifier = Modifier.fillMaxSize()) {
-
-        Text(
-            text = "Top Destinations",
-            style = MaterialTheme.typography.headlineSmall,
-            modifier = Modifier.padding(16.dp)
-        )
-
-        LazyColumn {
-            items(places) { place ->
-                PlaceItem(place)
-            }
 }
